@@ -84,7 +84,7 @@ These are the same types of insights used by real streaming platforms to decide 
 
 How to Run Locally
 1. Clone the repository
-git clone https://github.com/Conspirer/netflix_eda.git
+git clone https://github.com/RishabRajGupta/netflix-eda.git
 cd netflix_eda
 
 2. Start the Backend (Flask API)
